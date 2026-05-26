@@ -58,6 +58,12 @@
   background-color: var(--maincolor) !important;
   color: white !important;
 }
+a:link{
+text-decoration: none;
+}
+a:visited{
+  text-decoration: none;
+}
 
 
 
@@ -100,4 +106,7 @@
    .hero-content h1 {
     font-size: 32px;
   } 
+  .flex{
+    width: 100%;
+  }
 }
